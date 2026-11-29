@@ -4,24 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YoClipeo</title>
-<meta name="description" content="YoClipeo: clips verticales desde tus videos y directos, en tu propia computadora.">
+<meta name="description" content="YoClipeo: programa gratuito y de código abierto para sacar clips cortos de videos y directos, en tu propia computadora.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<header>
+  <a class="logo" href="./"><i>▶</i>YoClipeo</a>
+  <nav><a href="./" aria-current="page">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a></nav>
+</header>
 <main>
-  <header><a class="mark" href="./">Yo<b>Clipeo</b></a><nav><a href="./" aria-current="page">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a></nav></header>
-  <h1>Clips verticales desde tus videos y directos</h1>
-  <p class="mut">YoClipeo es un programa gratis que funciona en tu propia computadora con Windows. Toma un video o un directo, encuentra los mejores momentos y los convierte en clips verticales con subtítulos, listos para subir.</p>
+  <h1>Clips cortos de tus videos y directos, en tu computadora</h1>
+  <p class="mut">YoClipeo es un programa gratuito y de código abierto. Lo instalas en tu PC con Windows, le das un video o un directo, y te propone los mejores momentos como clips verticales con subtítulos, listos para revisar y publicar.</p>
+  <p><a class="btn" href="https://github.com/luisolisd/yoclipeo">Descargar en GitHub</a><a class="btn alt" href="https://github.com/luisolisd/yoclipeo/issues">Reportar un problema</a></p>
+
   <div class="card">
+    <h2 style="margin-top:0">Qué hace</h2>
     <ul>
-      <li>Todo se procesa en tu PC: tus videos no pasan por ningún servidor nuestro.</li>
-      <li>Puedes elegir los momentos con IA local, con tu propia clave de un servicio de IA o sin IA.</li>
-      <li>Puedes publicar en tu canal de YouTube y mandar clips a tus borradores de TikTok con tus propias apps, siempre después de confirmarlo tú.</li>
+      <li>Baja o abre el video (un archivo, YouTube o Kick, incluso directos que sigues hora por hora).</li>
+      <li>Transcribe la voz en tu propia computadora.</li>
+      <li>Elige los momentos con una IA: una local (Ollama) o Claude, con tu propia clave.</li>
+      <li>Arma cada clip en vertical con subtítulos, encuadre y tu marca, y lo exporta en MP4.</li>
+      <li>Si tú lo conectas, sube clips a tu canal de YouTube o los manda a tus borradores de TikTok para que tú los publiques.</li>
     </ul>
   </div>
-  <p><a class="btn" href="https://github.com/luisolisd/yoclipeo/releases/latest">Descargar YoClipeo</a></p>
-  <p class="mut">El código está en <a href="https://github.com/luisolisd/yoclipeo">GitHub</a>. Gratis. Prohibida su venta.</p>
-  <footer>Desarrollado por luisolisd · <a href="terminos.html">Términos</a> · <a href="privacidad.html">Privacidad</a></footer>
+
+  <div class="card">
+    <h2 style="margin-top:0">Cómo usa TikTok</h2>
+    <p>La conexión con TikTok es opcional. Cuando la activas, YoClipeo te pide permiso con el inicio de sesión oficial de TikTok y solo usa dos permisos:</p>
+    <ul>
+      <li><b>user.info.basic</b>: para mostrarte el nombre de la cuenta conectada.</li>
+      <li><b>video.upload</b>: para mandar a tus borradores de TikTok los clips que tú eliges. Nada se publica solo: tú abres TikTok, revisas el borrador y decides si lo publicas.</li>
+    </ul>
+    <p>El permiso se guarda cifrado en tu computadora. Puedes desconectarlo cuando quieras desde YoClipeo o desde TikTok. Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+  </div>
+
+  <hr>
+  <span class="lang">English</span>
+  <h2>Short clips from your videos and live streams, on your own computer</h2>
+  <p>YoClipeo is a free, open-source Windows app. Give it a video or a live stream and it suggests the best moments as vertical clips with captions, ready for you to review and post.</p>
+  <p>The TikTok connection is optional. It uses TikTok's official login and only two scopes: <b>user.info.basic</b> (to show the connected account's name) and <b>video.upload</b> (to send the clips you choose to your TikTok drafts; nothing is posted automatically). The access token is stored encrypted on your computer and you can disconnect at any time. See the <a href="terminos.html">Terms of Service</a> and the <a href="privacidad.html">Privacy Policy</a>.</p>
 </main>
+<footer>YoClipeo · hecho por <a href="https://github.com/luisolisd">luisolisd</a> · gratis y de código abierto</footer>
 </body>
 </html>

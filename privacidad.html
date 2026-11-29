@@ -3,46 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad · YoClipeo</title>
+<title>Privacidad · YoClipeo</title>
+<meta name="description" content="Política de privacidad de YoClipeo.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<header>
+  <a class="logo" href="./"><i>▶</i>YoClipeo</a>
+  <nav><a href="./">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html" aria-current="page">Privacidad</a></nav>
+</header>
 <main>
-  <header><a class="mark" href="./">Yo<b>Clipeo</b></a><nav><a href="./">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html" aria-current="page">Privacidad</a></nav></header>
   <h1>Política de privacidad</h1>
-  <p class="mut">Última actualización: 27 de noviembre de 2026</p>
+  <p class="mut">Última actualización: 29 de noviembre de 2026</p>
 
-  <div class="card"><p style="margin:0">En pocas palabras: YoClipeo funciona en tu computadora. No tenemos servidores que reciban tus videos ni tus datos, y no juntamos información de quienes lo usan.</p></div>
+  <p>YoClipeo es un programa que se instala y funciona en tu propia computadora. No tiene servidores propios, no tiene cuentas de usuario y no recopila datos sobre ti. Quien lo desarrolla no recibe tus videos, tus clips ni tus datos.</p>
 
-  <h2>Qué se queda en tu computadora</h2>
+  <h2>Qué se guarda y dónde</h2>
+  <p>Todo se guarda en la carpeta del programa, en tu computadora: los videos que abres, las transcripciones, los clips, tus ajustes y, si conectas servicios, sus permisos de acceso. Los permisos y las claves se guardan cifrados con la protección de Windows de tu usuario. Puedes borrar todo eso cuando quieras borrando los proyectos o la carpeta del programa.</p>
+
+  <h2>TikTok</h2>
+  <p>La conexión con TikTok es opcional y solo ocurre si tú pulsas «Conectar con TikTok» y aceptas en la página oficial de TikTok. YoClipeo pide estos permisos:</p>
   <ul>
-    <li>Tus videos, clips, transcripciones y ediciones.</li>
-    <li>Tus ajustes y tus claves.</li>
-    <li>Los permisos de YouTube y TikTok. Se guardan cifrados con tu cuenta de Windows y no sirven si se copian a otro equipo.</li>
+    <li><b>user.info.basic</b>: lee el identificador y el nombre visible de tu cuenta, solo para mostrarte qué cuenta está conectada.</li>
+    <li><b>video.upload</b>: manda a tus borradores de TikTok los clips que tú eliges. No publica nada por su cuenta: tú abres TikTok, revisas el borrador y decides si lo publicas.</li>
+  </ul>
+  <p>Qué datos de TikTok se guardan: el nombre visible y el identificador de la cuenta, el permiso de acceso (cifrado) y una lista de los envíos con su estado («enviado», «en tu TikTok», «publicado»). Todo queda en tu computadora; no se comparte con nadie más ni se usa para publicidad, perfiles o entrenamiento de IA.</p>
+  <p>Para desconectar, pulsa «Desconectar» en YoClipeo: el programa le pide a TikTok que anule el permiso y borra lo guardado. También puedes quitarlo en TikTok, en Ajustes y privacidad › Seguridad › Apps y servicios.</p>
+
+  <h2>Otros servicios que usas tú</h2>
+  <p>YoClipeo solo se conecta a otros servicios cuando tú usas la función correspondiente, y cada uno tiene su propia política de privacidad:</p>
+  <ul>
+    <li><b>YouTube y Kick</b>: para bajar los videos o directos que indicas y, si lo conectas, subir clips a tu canal de YouTube.</li>
+    <li><b>Claude (Anthropic)</b>: solo si eliges a Claude para escoger los momentos y pones tu propia clave; se le manda el texto transcrito del video. Si usas la IA local (Ollama), nada sale de tu computadora.</li>
+    <li><b>GitHub</b>: para revisar si hay una versión nueva del programa.</li>
   </ul>
 
-  <h2>Cuándo YoClipeo se conecta a otros servicios</h2>
-  <p>Solo cuando tú lo pides o lo activas:</p>
+  <h2>Niños</h2>
+  <p>YoClipeo no está dirigido a menores de 13 años y no recopila datos de nadie.</p>
+
+  <h2>Cambios y contacto</h2>
+  <p>Si esta política cambia, se actualiza en esta página con su fecha. Para dudas o para reportar algo, abre un tema en <a href="https://github.com/luisolisd/yoclipeo/issues">github.com/luisolisd/yoclipeo/issues</a>.</p>
+
+  <hr>
+  <span class="lang">English</span>
+  <h2>Privacy Policy</h2>
+  <p class="mut">Last updated: November 29, 2026</p>
+  <p>YoClipeo is a desktop app that runs on your own computer. It has no servers, no user accounts and does not collect data about you. The developer never receives your videos, clips or data.</p>
+  <h3>What is stored and where</h3>
+  <p>Everything stays in the app folder on your computer: the videos you open, transcripts, clips, settings and, if you connect services, their access tokens. Tokens and keys are encrypted with your Windows user's data protection. You can delete all of it at any time.</p>
+  <h3>TikTok</h3>
+  <p>Connecting TikTok is optional and only happens when you click «Connect with TikTok» and approve on TikTok's official page. YoClipeo requests:</p>
   <ul>
-    <li><b>YouTube y TikTok:</b> al conectar tus cuentas, con tus propias apps. Se usan para subir los videos que confirmas y para saber cómo quedaron. En TikTok, YoClipeo lee tu nombre visible y manda videos a tus borradores; no publica por ti.</li>
-    <li><b>Servicios de IA:</b> si eliges uno con tu propia clave, se le manda el texto de la transcripción para elegir los mejores momentos. Con la IA local o sin IA, no sale nada de tu PC.</li>
-    <li><b>Descargas:</b> si pegas un enlace, el video se descarga desde ese sitio. En videos de Kick también se lee el chat público de esos momentos.</li>
-    <li><b>Actualizaciones:</b> YoClipeo revisa en GitHub si hay una versión nueva. Se puede apagar en Ajustes.</li>
+    <li><b>user.info.basic</b>: reads your account's open ID and display name, only to show which account is connected.</li>
+    <li><b>video.upload</b>: sends the clips you choose to your TikTok drafts. It never posts on its own: you open TikTok, review the draft and decide whether to post it.</li>
   </ul>
-
-  <h2>Qué no hacemos</h2>
-  <ul>
-    <li>No vendemos ni compartimos datos.</li>
-    <li>No usamos rastreadores, anuncios ni estadísticas de uso.</li>
-    <li>No guardamos tus permisos fuera de tu computadora.</li>
-  </ul>
-
-  <h2>Cómo borrar tus datos</h2>
-  <p>Desde Ajustes puedes desconectar YouTube y TikTok: se quita el permiso en ese servicio y se borra de tu PC. Al desinstalar YoClipeo y borrar su carpeta, se borra todo lo demás. También puedes quitar el permiso desde la configuración de seguridad de tu cuenta de YouTube o TikTok.</p>
-
-  <h2>Contacto</h2>
-  <p>Para dudas, abre un reporte en <a href="https://github.com/luisolisd/yoclipeo/issues">GitHub</a>.</p>
-  <footer>Desarrollado por luisolisd · <a href="./">Inicio</a> · <a href="terminos.html">Términos</a></footer>
+  <p>Stored TikTok data: display name, open ID, the access token (encrypted) and a list of sends with their status. It stays on your computer and is never shared, sold, used for advertising, profiling or AI training. To disconnect, click «Disconnect» in YoClipeo (the app revokes the token with TikTok and deletes the stored data) or remove the app in TikTok › Settings and privacy › Security › Apps and services.</p>
+  <h3>Other services</h3>
+  <p>YoClipeo only contacts YouTube, Kick, Anthropic (Claude, only with your own API key, receiving the transcript text) or GitHub (update checks) when you use the related feature. Each service has its own privacy policy.</p>
+  <h3>Children, changes and contact</h3>
+  <p>YoClipeo is not directed to children under 13. Changes to this policy are posted on this page with a new date. Contact: <a href="https://github.com/luisolisd/yoclipeo/issues">github.com/luisolisd/yoclipeo/issues</a>.</p>
 </main>
+<footer>YoClipeo · hecho por <a href="https://github.com/luisolisd">luisolisd</a> · <a href="terminos.html">Términos</a></footer>
 </body>
 </html>
